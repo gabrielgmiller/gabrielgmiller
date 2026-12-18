@@ -21,7 +21,7 @@ Computer Engineering student at UFOP (Brazil), with an exchange semester at Hoch
 - **Os usos da IA: do navegador ao agente**<br>
   <sub>talk for engineering students · UFOP/ICEA</sub>
 - **Recommending anomaly detectors via meta-learning**<br>
-  <sub>undergraduate thesis · UFOP · defended with full marks · [code](https://github.com/gabrielgmiller/TCC2)</sub>
+  <sub>undergraduate thesis · UFOP · defended with full marks · [code](https://github.com/gabrielgmiller/ts-anomaly-recommender)</sub>
 
 ### contact
 
